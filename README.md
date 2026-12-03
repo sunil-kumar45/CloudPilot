@@ -1,6 +1,3 @@
-# CloudPilot
-
-> **AI-Powered Cloud Deployment, Repository Intelligence & Observability Platform**
 
 CloudPilot is a full-stack developer platform that analyzes GitHub repositories, evaluates deployment readiness, automates Docker-based deployments, monitors running applications, and provides AI-assisted diagnostics.
 
