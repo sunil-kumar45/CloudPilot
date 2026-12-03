@@ -625,13 +625,10 @@ Additional technical documentation:
   
 # 👨‍💻 Author
 
-**Lunavath Praveen Kumar**
+**Ramavath Sunil Kumar**
 
-B.Tech — Mathematics and Computing  
+B.Tech — Metallurgical Engineering and Materials Science
 Indian Institute of Technology Indore
-
-- GitHub: [L-Praveen36](https://github.com/L-Praveen36)
-- Portfolio: [portfolio-praveen-one](https://portfolio-praveen-one.vercel.app/)
 
 ---
 
